@@ -1,0 +1,4 @@
+Ce fichier présente ma partie du projet Cyber :
+-contrôle d'accès et sécurité du matériel :
+Scanner une carte personnelle à l'entrée du campus et bloquer l'accès aux salles PC, serveurs et datacenter sans autorisation.
+Utile pour protéger le matériel contre le vol ou la casse, repérer qui était présent, et désactiver vite une carte perdue ou cassée.

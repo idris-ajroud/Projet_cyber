@@ -1,0 +1,3 @@
+-gestion des entrées dans le campus avec un badge wi-fi :
+Mettre en place un badge wi-fi (ou une connexion automatique sur le téléphone) qui détecte et valide l'identité de chaque élève et membre du personnel dès qu'il entre sur le campus.
+Utile pour contrôler automatiquement qui rentre dans l'école sans file d'attente, empêcher les personnes extérieures d'accéder au bâtiment et sécuriser le matériel (pc, serveurs) à l'intérieur.

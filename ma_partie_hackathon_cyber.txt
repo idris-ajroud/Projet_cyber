@@ -1,0 +1,15 @@
+-sécurisation physique et environnementale du datacenter :
+Mettre en place un sas sécurisé avec double authentification (code PIN + biométrie) uniquement pour les administrateurs réseau, des caméras de surveillance 24h/24, une climatisation dédiée avec capteurs de température, un système anti-incendie automatique et des onduleurs reliés à un groupe électrogène.
+Utile pour protéger le datacenter contre toute intrusion, éviter la surchauffe ou la destruction des serveurs et garantir que le matériel reste alimenté même en cas de coupure de courant sur le campus.
+
+-supervision en temps réel et maintenance préventive (MCO) :
+Installer un logiciel de monitoring centralisé (comme Zabbix ou Prometheus) qui surveille en continu la charge des serveurs, l'état des switchs/routeurs et le trafic réseau, avec des alertes automatiques par mail ou SMS dès qu'une anomalie apparaît, ainsi que la gestion automatique des mises à jour de sécurité.
+Utile pour maintenir les équipements réseau et les serveurs en condition opérationnelle 24h/24, détecter les pannes avant qu'elles ne bloquent l'école et corriger les failles de sécurité rapidement.
+
+-sauvegardes isolées et plan de reprise d'activité (PRA) :
+Mettre en place des sauvegardes automatiques quotidiennes des serveurs et des configurations réseau selon la règle du 3-2-1, dont une copie stockée hors ligne (déconnectée du réseau) et une autre sur un site distant sécurisé.
+Utile pour pouvoir redémarrer rapidement le système informatique de l'école sans perte de données en cas d'attaque par ransomware ou de panne matérielle majeure sur le datacenter.
+
+-segmentation réseau (VLAN) et pare-feu nouvelle génération :
+Découper l'architecture réseau du campus en plusieurs zones isolées (VLAN étudiants, VLAN administration, VLAN serveurs/datacenter et VLAN invités) protégées par un pare-feu (Firewall) avec filtrage des flux et détection d'intrusion (IDS/IPS).
+Utile pour empêcher qu'un appareil infecté sur le réseau étudiant ou invité puisse accéder aux serveurs de l'école ou paralyser les équipements réseau centraux.
